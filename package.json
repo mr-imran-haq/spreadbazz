@@ -1,7 +1,7 @@
 {
-  "name": "spreadbaaz",
+  "name": "spreadbazz",
   "version": "1.0.0",
-  "description": "Spreadbaaz - 4-player real-time online card game for friends. Create a room and play together with no login.",
+  "description": "Spreadbazz - 4-player real-time online card game for friends. Create a room and play together with no login.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",

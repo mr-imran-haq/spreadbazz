@@ -1,6 +1,6 @@
 'use strict';
 /**
- * Spreadbaaz - realtime server.
+ * Spreadbazz - realtime server.
  * Plain Node http server (static files + SEO files) and a WebSocket endpoint at /ws.
  * Everything lives in memory: when the match ends / the room empties, it is gone.
  */
@@ -13,7 +13,7 @@ const { Room, makeCode, cleanName } = require('./game');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
-const PUBLIC_URL = (process.env.PUBLIC_URL || '').replace(/\/+$/, '');
+const PUBLIC_URL = (process.env.PUBLIC_URL || process.env.RENDER_EXTERNAL_URL || '').replace(/\/+$/, '');
 
 const rooms = new Map();
 
@@ -263,7 +263,7 @@ setInterval(() => {
 }, 20000);
 
 server.listen(PORT, () => {
-  console.log(`Spreadbaaz is running → http://localhost:${PORT}`);
+  console.log(`Spreadbazz is running → http://localhost:${PORT}`);
 });
 
 module.exports = { server, rooms };

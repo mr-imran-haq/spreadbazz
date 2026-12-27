@@ -1,6 +1,6 @@
-# Spreadbaaz – 4-player online card game
+# Spreadbazz – 4-player online card game
 
-Spreadbaaz is a real-time, four-player trick-taking card game for friends. Create a room, share the room code, and play together from a phone, tablet, or computer. No account or login is required.
+Spreadbazz is a real-time, four-player trick-taking card game for friends. Create a room, share the room code, and play together from a phone, tablet, or computer. No account or login is required.
 
 ## Run locally
 
@@ -16,7 +16,7 @@ To let friends on the same Wi-Fi network join, share `http://<your-pc-ip>:3000`.
 
 ## Deploy online
 
-Spreadbaaz uses a Node.js HTTP server and WebSockets. It cannot run as a static-only site on GitHub Pages or Netlify.
+Spreadbazz uses a Node.js HTTP server and WebSockets. It cannot run as a static-only site on GitHub Pages or Netlify.
 
 For Render (Web Service):
 - Runtime: Node

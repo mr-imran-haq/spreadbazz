@@ -1,6 +1,6 @@
 'use strict';
 /**
- * Spreadbaaz - game engine (pure logic, no network code).
+ * Spreadbazz - game engine (pure logic, no network code).
  *
  * Suits : S = Trump (Pan / spade), H = Love (heart), C = Chira (club), D = Dice (diamond)
  * Ranks : 14 = A (strongest) ... 2 (weakest)
